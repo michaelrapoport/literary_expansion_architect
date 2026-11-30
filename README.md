@@ -1,47 +1,65 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+![literary_expansion_architect banner](assets/banner.png)
 
-# ✍️ Literary Expansion Architect
-### Autonomous Style DNA Preservation & Project Expansion
+# literary_expansion_architect
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node.js](https://img.shields.io/badge/Node.js-20.x-green.svg)](https://nodejs.org/)
-[![Vite](https://img.shields.io/badge/Vite-5.x-blue.svg)](https://vitejs.dev/)
-[![Gemini 2.0](https://img.shields.io/badge/AI-Gemini%202.0%20Flash-blueviolet.svg)](https://aistudio.google.com/)
+**Autonomous novel and manuscript expansion studio that extracts and preserves each author's unique Style DNA.**
 
-**Expand your writing projects autonomously while maintaining the unique stylistic DNA of the original author.**
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178c6?logo=typescript&logoColor=white)](tsconfig.json)
+[![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=black)](package.json)
+[![Vite](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white)](vite.config.ts)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/michaelrapoport)
 
-</div>
+**Literary Expansion Architect (LEA)** analyzes seed manuscripts to extract stylistic fingerprints—vocabulary, sentence rhythm, tone, metaphor density, and narrative distance—and collaborates with authors to expand stories chapter by chapter while maintaining continuity.
 
-## 🚀 Overview
-The **Literary Expansion Architect** is a specialized creative tool designed for authors, screenwriters, and researchers. By analyzing an initial "seed" text, it extracts the underlying stylistic fingerprints—vocabulary, syntax, tone, and pacing—and uses them to autonomously generate continued narratives, supplementary chapters, or technical elaborations that are indistinguishable from the original source.
+## What Makes It Different
 
-## ✨ Key Features
-- **Style DNA Analysis**: Deep semantic profiling of the author's unique voice.
-- **Autonomous Continuation**: Generates logical extensions of plots or technical arguments.
-- **Consistency Guardrails**: Ensures characters, terminology, and themes remain coherent over long projects.
-- **Multi-Genre Support**: Optimized for both creative fiction and technical whitepaper expansion.
+- **Granular Style DNA Profiling (`GenerationConfig`):** Models 20+ explicit literary controls across structure (`Micro`, `Scene`, `Chapter`), pacing, prose complexity, sentence rhythm, POV, tense, narrative reliability, sensory density, subtext, and creativity (`types.ts`).
+- **Automated Recursive Polish & Lore Syphon:** Optional `autoCritique` and `autoLore` loops critique newly generated prose, check beat consistency (`checkBeatConsistency`), and extract character and world-bible updates automatically.
+- **Beat Sheet & Pacing Visualization:** Plan chapters via `BeatSheetEditor`, monitor narrative energy in `PacingGraph`, and execute multi-beat batch generation (`batchQueue`) or AutoPilot continuations.
+- **Client-Side Manuscript Ingestion & Export:** Imports text and PDF manuscripts directly in the browser (`pdf.js`) and exports formatted projects to JSON or DOCX-compatible HTML (`ExportPreviewModal.tsx`).
 
-## 🛠️ Tech Stack
-- **Frontend**: Vite + React + TypeScript
-- **AI Core**: Google Gemini 2.0 Flash
-- **Styling**: Tailwind CSS
-- **Orchestration**: Custom prompt chaining for style preservation
+## Key Capabilities
 
-## 🎮 Getting Started
+- **Source Chunking & Style Extraction:** Upload seed files via `FileUploader` to extract metadata, literary DNA, and starting world-bible entries (`extractMetadata`, `analyzeStyle`).
+- **Interactive Branching & Chaos Twists:** Choose between generated narrative paths in `DecisionPanel` or inject controlled plot twists (`generateChaosTwist`).
+- **World Bible & Continuity Tracking:** Inspect and edit persistent lore entries and character statuses in `WorldBiblePanel`.
+- **Chapter Refinement & Quick Chat:** Revise scenes with targeted presets (`RefinementPanel`) or query story context in `QuickChat`.
 
-### Installation
-1.  **Clone & Install**:
-    ```bash
-    npm install
-    ```
-2.  **Environment**:
-    Create `.env.local` and add `GEMINI_API_KEY=your_key_here`.
-3.  **Run**:
-    ```bash
-    npm run dev
-    ```
+## Tech Stack
 
----
-**Author**: M. Keith Rapoport
-**License**: MIT
+- **Frontend:** React 19, TypeScript 5.8, Vite 6, Tailwind CSS (CDN), Lucide React
+- **AI Integration:** `@google/genai` (Google Gemini)
+- **Document Parsing & Export:** PDF.js (`3.11.174`), browser persistence (`services/persistenceService.ts`), HTML/DOCX export
+
+## Quick Start
+
+```bash
+# 1. Install dependencies
+npm install
+
+# 2. Configure your Gemini API key in .env.local
+echo "GEMINI_API_KEY=your_key_here" > .env.local
+
+# 3. Start the Vite development server (http://localhost:3000)
+npm run dev
+
+# 4. Build for production
+npm run build
+```
+
+## Support
+
+- **GitHub Sponsors:** https://github.com/sponsors/michaelrapoport
+- **Buy Me a Coffee:** https://www.buymeacoffee.com/michaelrapoport
+- **Ko-fi:** https://ko-fi.com/michaelrapoport
+- **Crypto:**
+  - **USDT:** `TRcCpEQnsUTQWg4axgpqmEkkh99uSP8rdC`
+  - **FARTCOIN:** `CEA4ngqYSPNMSK381StNp13g6bioNCHBgATJzQYZNAAa`
+  - **USDC:** `CEA4ngqYSPNMSK381StNp13g6bioNCHBgATJzQYZNAAa`
+  - **ETC:** `0xdfd9ACEF59E0A7ed2F9911BdEEe59301Fae5e79c`
+
+## Author & License
+
+- **Author:** **Michael Rapoport** — michaelrapoport@gmail.com · https://github.com/michaelrapoport
+- **License:** MIT License — see [LICENSE](LICENSE) for details
